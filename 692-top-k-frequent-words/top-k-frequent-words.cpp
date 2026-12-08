@@ -1,6 +1,7 @@
 class Solution {
 public:
-  static 
+static
+ 
   bool compare(const pair<int,string> & a,const pair<int,string> & b)
         {
             if (a.first==b.first)
