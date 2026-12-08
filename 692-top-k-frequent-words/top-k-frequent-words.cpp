@@ -8,9 +8,6 @@ public:
             return a.first>b.first;
         }
     vector<string> topKFrequent(vector<string>& words, int k) {
-
-      
-       sort(words.begin(),words.end());
         unordered_map<string,int>mpp;
         for(auto & it: words)
         {
